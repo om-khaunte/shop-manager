@@ -32,7 +32,7 @@ const anyone = (): Firestore => env.unauthenticatedContext().firestore() as unkn
 beforeAll(async () => {
   env = await initializeTestEnvironment({
     projectId: "demo-114-shop",
-    firestore: { rules: readFileSync(resolve(__dirname, "../../firestore.open.rules"), "utf8") },
+    firestore: { rules: readFileSync(resolve(__dirname, "../../firebase/firestore.open.rules"), "utf8") },
   });
 });
 

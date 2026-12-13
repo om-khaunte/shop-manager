@@ -28,7 +28,7 @@ const as = (uid: string | null): Firestore =>
 beforeAll(async () => {
   env = await initializeTestEnvironment({
     projectId: "demo-114-shop",
-    firestore: { rules: readFileSync(resolve(__dirname, "../../firestore.rules"), "utf8") },
+    firestore: { rules: readFileSync(resolve(__dirname, "../../firebase/firestore.rules"), "utf8") },
   });
 });
 

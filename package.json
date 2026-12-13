@@ -10,11 +10,11 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "emulators": "npx --yes firebase-tools@15 emulators:start --project demo-114-shop",
+    "emulators": "npx --yes firebase-tools@15 emulators:start --config firebase/firebase.json --project demo-114-shop",
     "dev:emulators": "NEXT_PUBLIC_USE_FIREBASE_EMULATORS=true next dev --turbopack",
-    "test:rules": "npx --yes firebase-tools@15 emulators:exec --only firestore --project demo-114-shop \"vitest run --config vitest.rules.config.mts\"",
+    "test:rules": "npx --yes firebase-tools@15 emulators:exec --config firebase/firebase.json --only firestore --project demo-114-shop \"vitest run --config vitest.rules.config.mts\"",
     "seed:emulator": "node scripts/seed-emulator.mjs",
-    "deploy:rules": "npx --yes firebase-tools@15 deploy --only firestore:rules --project shop-114"
+    "deploy:rules": "npx --yes firebase-tools@15 deploy --config firebase/firebase.json --only firestore:rules --project shop-114"
   },
   "dependencies": {
     "firebase": "^12.19.0",

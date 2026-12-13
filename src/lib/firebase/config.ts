@@ -4,9 +4,9 @@ export const SHOP_ID = process.env.NEXT_PUBLIC_SHOP_ID || "shop-114";
 export const USE_EMULATORS = process.env.NEXT_PUBLIC_USE_FIREBASE_EMULATORS === "true";
 
 /**
- * "open": no sign-in; anyone with the link can view and edit (pairs with firestore.open.rules).
+ * "open": no sign-in; anyone with the link can view and edit (pairs with firebase/firestore.open.rules).
  * "accounts": anyone can view and search without signing in. To edit, a person signs in (Google or
- * email + password), requests access, and an admin approves (pairs with firestore.rules).
+ * email + password), requests access, and an admin approves (pairs with firebase/firestore.rules).
  * "google" is accepted as an older name for "accounts".
  */
 export const AUTH_MODE: "open" | "accounts" = ["accounts", "google"].includes(process.env.NEXT_PUBLIC_AUTH_MODE ?? "") ? "accounts" : "open";
